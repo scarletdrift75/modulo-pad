@@ -1,0 +1,2 @@
+-- modulo-pad — minimal Lua helper module
+-- Author: @scarletdrift75
